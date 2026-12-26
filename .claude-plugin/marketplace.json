@@ -1,0 +1,16 @@
+{
+  "name": "athenous-meta-ads",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "Facebook and Instagram ads: account review, creative fatigue, results drop, audience and structure check, and creative test plan."
+  },
+  "plugins": [
+    {
+      "name": "athenous-meta-ads",
+      "source": "./",
+      "description": "Facebook and Instagram ads: account review, creative fatigue, results drop, audience and structure check, and creative test plan. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Meta."
+    }
+  ]
+}

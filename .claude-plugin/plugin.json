@@ -1,0 +1,25 @@
+{
+  "name": "athenous-meta-ads",
+  "displayName": "Athenous for Meta Ads",
+  "version": "1.0.0",
+  "description": "Facebook and Instagram ads: account review, creative fatigue, results drop, audience and structure check, and creative test plan. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Meta.",
+  "author": {
+    "name": "Athenous",
+    "url": "https://athenous.io"
+  },
+  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-meta-ads",
+  "documentationUrl": "https://github.com/Athenous/athenous-meta-ads#readme",
+  "supportUrl": "https://athenous.io/contact/",
+  "privacyPolicyUrl": "https://athenous.io/privacy-policy/",
+  "termsOfServiceUrl": "https://athenous.io/terms-of-service/",
+  "repository": "https://github.com/Athenous/athenous-meta-ads",
+  "license": "CC-BY-4.0",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "creative-fatigue",
+    "ads-audit"
+  ]
+}
