@@ -17,7 +17,7 @@ Athenous is independent of Meta. Meta does not make, sponsor or endorse this plu
 | Skill | What you get |
 | --- | --- |
 | `meta-ads-account-review` | Problems ranked by the money they touch, and three next steps |
-| `meta-ads-creative-fatigue` | Each ad marked tired, watch or healthy |
+| `meta-ads-creative-fatigue` | Each ad marked tired, watch, healthy or too early |
 | `meta-ads-results-drop` | The most likely cause of a fall, and what to check first |
 | `meta-ads-audience-structure` | Which ad sets to merge, exclude or keep |
 | `meta-ads-creative-test` | A test with one question, a budget and a stop rule |

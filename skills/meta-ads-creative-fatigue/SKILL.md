@@ -5,7 +5,7 @@ description: "Finds Facebook and Instagram ads that are wearing out by comparing
 
 # Meta creative fatigue check
 
-**Result:** each ad marked tired, watch or healthy.
+**Result:** each ad marked tired, watch, healthy or too early.
 
 ## What you need
 
@@ -14,12 +14,13 @@ description: "Finds Facebook and Instagram ads that are wearing out by comparing
 
 ## Steps
 
-1. For each ad take its first two full weeks with real spend as its own baseline.
-2. Compare the last two weeks: link click rate, cost per result, frequency and CPM.
-3. Tired: click rate clearly down, cost per result up and frequency up, all together.
-4. Watch: only one or two of these moved.
-5. If every ad got worse in the same week, the cause is not the creative. Check the season, CPM, budget and tracking.
-6. Choose which tired ad to replace first, by spend.
+1. Set apart ads that ran less than four full weeks. It is too early: their first and last weeks are the same.
+2. For the others, take the first two full weeks with real spend as the baseline of that ad.
+3. Compare the last two full weeks: link click rate, cost per result, frequency and CPM. Use weekly figures. Frequency since the start always goes up.
+4. Tired: click rate down and cost per result up, each by about 20 percent or more, while frequency rises.
+5. Watch: only one of them moved, or the ad has few results. Healthy: neither moved.
+6. If every ad got worse in the same week, the cause is not the creative. Check the season, CPM, budget and tracking.
+7. Choose which tired ad to replace first, by spend.
 
 ## Watch out
 

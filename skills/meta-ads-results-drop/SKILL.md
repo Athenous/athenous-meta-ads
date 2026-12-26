@@ -17,7 +17,7 @@ description: "Explains a sudden fall in Facebook or Instagram ad results by foll
 
 1. Compare equal periods with the same weekdays. Leave out today and yesterday.
 2. Check tracking first: did real orders or leads fall as well? If not, it is a reporting problem.
-3. Break the cost per result into CPM, link click rate and conversion rate after the click. Find which one moved most.
+3. Cost per result equals CPM divided by 1,000, by the link click rate and by the conversion rate after the click. Compute the three for both periods. The one with the largest relative change explains most of the rise.
 4. CPM up: competition, season, narrow audience or low ad quality. Click rate down: creative. Conversion after click down: page, offer, price, stock or tracking.
 5. Find the ad sets that explain most of the change.
 6. Line up the date of the change with the list of edits.
